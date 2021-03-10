@@ -47,7 +47,7 @@ After running the linker, we now have a wasm binary, but this isn't enough to ru
 And with that, we can run the wasm binary and go to town! :)
 
 Now for the build steps...
-# `lld` & `llc`
+# `llc` & `lld`
 For this, you'll want a fairly beefy machine, because we have no choice but to build the LLVM toolchain. I used AWS EC2 c5a.8xlarge with 30GB storage (this is fairly expensive, so **STOP** the instance once you're done).
 ## Packages
 ```sh
