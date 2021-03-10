@@ -30,7 +30,7 @@ Quick (incomplete) overview of the compilation process w/ LLVM:
 There are many prior arts to getting parts of the LLVM toolchain running on the browser:
 - Alon Zakai's [llvm.js](http://kripken.github.io/llvm.js/demo.html) [GitHub](https://github.com/kripken/llvm.js)
 
-This is perhaps the first successful attempt at this. It (appears to?) execute the LLVM IR directly using an earlier version of Emscripten. `llvm-as` and `llvm-dis` are used for LLVM IR validation and pretty-printing.
+This is perhaps the first successful attempt at this. It (appears to?) execute the LLVM IR directly using an earlier version of Emscripten (which was in JavaScript). `llvm-as` and `llvm-dis` are used for LLVM IR validation and pretty-printing. This approach probably doesn't work anymore as Emscripten (or at least the SDK) now requires Node.js and Python, among other things.
 - Todd Fleming's [cib](https://tbfleming.github.io/cib/) [GitHub](https://github.com/tbfleming/cib)
 
 This (appears to?) compile `clang` along with a ([bespoke?](https://github.com/tbfleming/cib/blob/master/src/rtl/CMakeLists.txt)) WASM runtime with Emscripten. No idea how all this works, the build scripts are... not pretty.
